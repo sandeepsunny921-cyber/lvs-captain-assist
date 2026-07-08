@@ -1,24 +1,12 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>LVS Captain Assist Pro</title>
-</head>
-<body>
-<h1>LVS Captain Assist Pro</h1>
+LVS Captain Assist Pro
 
-<h2>Driver Assistant App</h2>
+Professional Driver Assistant Application
 
-<p>
-LVS Captain Assist Pro helps drivers receive ride alerts,
-manage subscriptions and improve ride acceptance.
-</p>
+Features:
+• Ride Alert Detection
+• Ride Monitoring
+• Driver Assistance Tools
+• Subscription Management
 
-<p>
-Contact: lvscaptainassist@gmail.com
-</p>
-
-<a href="privacy.html">Privacy Policy</a><br>
-<a href="terms.html">Terms & Conditions</a>
-
-</body>
-</html>
+Contact:
+lvscaptainassist@gmail.com
